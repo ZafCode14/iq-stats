@@ -1,0 +1,50 @@
+{
+  "name": "iq-stats",
+  "version": "1.0.0",
+  "description": "IQ percentile, classification, and rarity utilities (mean=100, SD=15). Zero dependencies.",
+  "license": "MIT",
+  "author": "The IQ Town <support@theiqtown.com>",
+  "homepage": "https://www.theiqtown.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theiqtown/iq-stats.git"
+  },
+  "bugs": {
+    "url": "https://github.com/theiqtown/iq-stats/issues"
+  },
+  "keywords": [
+    "iq",
+    "intelligence",
+    "percentile",
+    "psychometrics",
+    "iq-score",
+    "classification",
+    "statistics"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx --test src/**/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
